@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-cyan: #00f0ff;
+  --color-neon-purple: #8a2be2;
+  --color-dark-bg: #0a0a0a;
+  --color-dark-card: #171717;
+  --font-sans: 'Inter', 'Outfit', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-gray-200 antialiased font-sans;
+  }
+}
+
