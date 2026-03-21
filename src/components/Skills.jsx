@@ -1,6 +1,19 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaJava, FaPython, FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaGithub, FaJs, FaServer, FaDatabase, FaCode, FaLaptopCode, FaNetworkWired, FaBrain, FaChartBar, FaEye } from 'react-icons/fa';
+import { SiC } from 'react-icons/si';
+import { SiFlask } from 'react-icons/si';
+import { SiDjango } from 'react-icons/si';
+import { SiPlotly } from 'react-icons/si';
+import { SiPython } from 'react-icons/si';
+import { SiJupyter } from 'react-icons/si';
+import { SiCisco } from 'react-icons/si';
+import { SiWireshark } from 'react-icons/si';
+import { SiMysql } from 'react-icons/si';
+import { SiMongodb } from 'react-icons/si';
+
+
+
 
 const skillCategories = [
   {
@@ -9,6 +22,7 @@ const skillCategories = [
       { name: 'Java', icon: <FaJava className="text-4xl text-[#f89820]" /> },
       { name: 'Python', icon: <FaPython className="text-4xl text-[#3776ab]" /> },
       { name: 'JavaScript', icon: <FaJs className="text-4xl text-[#f7df1e]" /> },
+      { name: 'C', icon: <SiC className="text-4xl text-[#A8B9CC]" /> },
     ]
   },
   {
@@ -16,9 +30,8 @@ const skillCategories = [
     skills: [
       { name: 'HTML', icon: <FaHtml5 className="text-4xl text-[#e34f26]" /> },
       { name: 'CSS', icon: <FaCss3Alt className="text-4xl text-[#1572b6]" /> },
-      { name: 'React', icon: <FaReact className="text-4xl text-[#61dafb]" /> },
-      { name: 'Node.js', icon: <FaNodeJs className="text-4xl text-[#339933]" /> },
-      { name: 'Express.js', icon: <FaServer className="text-4xl text-gray-400" /> },
+      { name: 'Flask', icon: <SiFlask className="text-4xl text-[#ffffff]" /> },
+      { name: 'Django', icon: <SiDjango className="text-4xl text-[#092e20]" /> },
     ]
   },
   {
@@ -32,9 +45,10 @@ const skillCategories = [
     title: 'Machine Learning',
     skills: [
       { name: 'NumPy/Pandas', icon: <FaChartBar className="text-4xl text-[#150458]" /> },
-      { name: 'TensorFlow', icon: <FaBrain className="text-4xl text-[#ff6f00]" /> },
       { name: 'Scikit-Learn', icon: <FaCode className="text-4xl text-[#f7931e]" /> },
-      { name: 'OpenCV/YOLOv5', icon: <FaEye className="text-4xl text-white" /> },
+      { name: 'Matplotlib', icon: <SiPlotly className="text-4xl text-[#11557c]" /> },
+      { name: 'Seaborn', icon: <SiPython className="text-4xl text-[#4c72b0]" /> },
+      
     ]
   },
   {
@@ -44,6 +58,14 @@ const skillCategories = [
       { name: 'VS Code', icon: <FaCode className="text-4xl text-[#007acc]" /> },
       { name: 'Eclipse', icon: <FaLaptopCode className="text-4xl text-[#2c2255]" /> },
       { name: 'Postman', icon: <FaNetworkWired className="text-4xl text-[#ff6c37]" /> },
+      
+      { name: 'Jupyter Notebook', icon: <SiJupyter className="text-4xl text-[#f37626]" /> },
+      { name: 'Cisco Packet Tracer', icon: <SiCisco className="text-4xl text-[#1ba0d7]" /> },
+      { name: 'Nmap', icon: <FaNetworkWired className="text-4xl text-[#00ff00]" /> },
+      { name: 'Wireshark', icon: <SiWireshark className="text-4xl text-[#1679a7]" /> },
+
+      { name: 'MySQL', icon: <SiMysql className="text-4xl text-[#4479a1]" /> },
+      { name: 'MongoDB Compass', icon: <SiMongodb className="text-4xl text-[#47a248]" /> },
     ]
   }
 ];

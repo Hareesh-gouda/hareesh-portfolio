@@ -29,24 +29,56 @@ const Experience = () => {
               </h3>
               <p className="text-gray-500 font-mono text-sm mt-2 mb-4">Dec 2024 – Present</p>
               
-              <ul className="space-y-3 text-gray-400">
-                <li className="flex items-start">
-                  <span className="text-neon-cyan mr-3 text-lg">▹</span>
-                  <span>Delivered 10+ training programs for IBM and Microsoft-affiliated initiatives in Python, JavaScript, React, and ML.</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-neon-cyan mr-3 text-lg">▹</span>
-                  <span>Engineered REST APIs, responsive UIs, and ML-based classification workflows.</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-neon-cyan mr-3 text-lg">▹</span>
-                  <span>Increased learner performance by 35% through mentoring, debugging support, and assessments.</span>
-                </li>
-                <li className="flex items-start">
-                  <span className="text-neon-cyan mr-3 text-lg">▹</span>
-                  <span>Designed hands-on coding tasks that strengthened understanding of algorithms and full-stack development.</span>
-                </li>
-              </ul>
+             <ul className="space-y-3 text-gray-400">
+  <li className="flex items-start">
+    <span className="text-neon-cyan mr-3 text-lg">▹</span>
+    <span>
+      Delivered <strong>25+ training batches</strong> impacting <strong>1000+ students</strong> across Engineering, MCA, and MBA programs.
+    </span>
+  </li>
+
+  <li className="flex items-start">
+    <span className="text-neon-cyan mr-3 text-lg">▹</span>
+    <span>
+      Conducted training under <strong>IBM, Microsoft, Intel, Cisco, and ITS initiatives</strong> across multiple technologies.
+    </span>
+  </li>
+
+  <li className="flex items-start">
+    <span className="text-neon-cyan mr-3 text-lg">▹</span>
+    <span>
+      Served as a trainer for the <strong>CMKKY (Govt. of Karnataka)</strong> program, delivering <strong>Java Full Stack training at KSOU, Mysore</strong>.
+    </span>
+  </li>
+
+  <li className="flex items-start">
+    <span className="text-neon-cyan mr-3 text-lg">▹</span>
+    <span>
+      Trained students in <strong>C, Java, Python, SQL, MongoDB, Data Science, Data Analytics, Machine Learning, Web Development, JavaScript, Power Platform, CCNA, and Network Security</strong>.
+    </span>
+  </li>
+
+  <li className="flex items-start">
+    <span className="text-neon-cyan mr-3 text-lg">▹</span>
+    <span>
+      Built <strong>REST APIs, responsive web applications, and ML-based classification systems</strong> for practical learning.
+    </span>
+  </li>
+
+  <li className="flex items-start">
+    <span className="text-neon-cyan mr-3 text-lg">▹</span>
+    <span>
+      Improved student performance by <strong>35%</strong> through mentoring, debugging sessions, and structured assessments.
+    </span>
+  </li>
+
+  <li className="flex items-start">
+    <span className="text-neon-cyan mr-3 text-lg">▹</span>
+    <span>
+      Certified <strong>NSDC Trainer</strong> with additional certifications in <strong>Electronics and Networking</strong>.
+    </span>
+  </li>
+</ul>
             </motion.div>
           </div>
 

@@ -20,14 +20,13 @@ const About = () => {
           
           <div className="relative z-10 space-y-6 text-gray-300 text-lg leading-relaxed">
             <p>
-              I am a detail-oriented Software Developer with a strong foundation in Computer Science Engineering. 
-              My expertise lies in building robust backend systems, developing efficient APIs, and applying Machine Learning techniques.
+              I am a passionate and detail-oriented Software Developer with a strong foundation in Computer Science Engineering. I specialize in building scalable backend systems, designing efficient APIs, and applying Machine Learning techniques to solve real-world problems.
             </p>
             <p>
-              I actively work with <span className="text-neon-cyan">Python, Web Technologies, APIs, and Machine Learning</span> to build solutions that are not just functional but scalable and maintainable. I am skilled in delivering responsive applications and improving data workflows.
+              With hands-on experience in <span className="text-neon-cyan">Python, Web Technologies, APIs, and Machine Learning</span> I focus on creating solutions that are not only functional but also optimized for performance, scalability, and maintainability. I enjoy transforming complex ideas into clean, efficient, and user-friendly applications.
             </p>
             <p>
-              Beyond development, I have a deep passion for education. As a Subject Matter Expert and Technical Trainer, I specialize in simplifying complex programming concepts, guiding students through hands-on coding sessions, and bridging the gap between theoretical knowledge and practical application.
+              Beyond development, I am deeply passionate about teaching and mentoring. As a Technical Trainer and Subject Matter Expert, I excel at breaking down complex programming concepts into simple, understandable ideas. I take pride in guiding students through practical, hands-on learning experiences and helping them bridge the gap between theory and real-world application.
             </p>
           </div>
         </div>

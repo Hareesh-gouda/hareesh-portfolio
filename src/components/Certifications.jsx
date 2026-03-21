@@ -21,7 +21,7 @@ const Certifications = () => {
         viewport={{ once: true }}
       >
         <h2 className="text-3xl md:text-4xl font-bold font-outfit mb-12 flex items-center gap-4">
-          <span className="text-neon-purple font-mono text-xl">07.</span> Certifications
+          <span className="text-neon-purple font-mono text-xl">05.</span> Certifications
           <div className="h-[1px] bg-gray-800 flex-grow ml-4"></div>
         </h2>
 
